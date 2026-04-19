@@ -4,7 +4,7 @@ Run with: pytest tests/
 """
 import pytest
 import json
-from app import app, db, Task
+from app.main import app, db, Task
 
 @pytest.fixture
 def client():

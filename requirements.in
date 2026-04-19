@@ -1,0 +1,42 @@
+# Direct dependencies only — pip-tools handles the rest
+
+fastapi
+uvicorn
+pydantic
+python-dotenv
+
+# Web framework
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+
+# Database
+sqlalchemy[asyncio]
+asyncpg>=0.29.0
+alembic>=1.13.0
+
+# Validation
+pydantic>=2.5.0
+pydantic-settings>=2.0.0
+
+# Caching
+redis>=5.0.0
+
+# Security
+python-jose[cryptography]>=3.3.0
+python-multipart>=0.0.9
+
+# HTTP client (to call akep-ai-service)
+httpx>=0.27.0
+
+# AWS SDK
+boto3>=1.34.0
+
+# # Shared library
+# akep-shared @ git+https://github.com/Don-Tech-Impact/akep-shared-py.git
+
+sqlalchemy[asyncio]
+# asyncpg         # async postgres driver for FastAPI
+psycopg2-binary # sync driver for Alembic migrations only
+# alembic
+passlib[bcrypt] # for password hashing in seed
+pgvector        # SQLAlchemy type for vector column
